@@ -1,0 +1,5 @@
+flask==3.0.0
+pypdf==4.0.1
+confluent-kafka>=2.11.1
+loguru==0.7.2
+python-json-logger==2.0.7
